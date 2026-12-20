@@ -1,34 +1,27 @@
 # Orelyx docs
 
-How [Orelyx](https://orelyx.vercel.app) works: launching a coin, the price curve, fees, locked liquidity, trading, market
-data and your wallet. These pages describe only what Orelyx does today.
+[Orelyx](https://orelyx.vercel.app) is a memecoin launchpad on Robinhood Chain: one transaction deploys a coin, creates its
+Uniswap v4 pool and locks the whole supply as liquidity. These pages explain how each part works, from the launch to the
+fees to the market data. They describe only what Orelyx does today.
 
-## Pages
-
-| Page | What it covers |
+| Page | Covers |
 | :--- | :--- |
-| [overview.md](overview.md) | What Orelyx is, getting started, networks |
-| [launch.md](launch.md) | The launch form, the launch transaction, the first buy and the launch window |
-| [curve.md](curve.md) | The price curve and the curve figure |
-| [fees.md](fees.md) | Every fee, how it is set and who receives it |
-| [liquidity-lock.md](liquidity-lock.md) | Why the liquidity cannot be removed, and how to check it |
-| [trading.md](trading.md) | The market, quotes, routing, slippage and approvals |
-| [market-data.md](market-data.md) | Where every number comes from |
-| [account.md](account.md) | The account page, connecting a wallet and the bulletin |
-| [contracts.md](contracts.md) | The contract addresses and the pool configuration |
-| [security.md](security.md) | Safe habits, and what is and is not guaranteed |
-| [troubleshooting.md](troubleshooting.md) | Common problems |
-| [glossary.md](glossary.md) · [faq.md](faq.md) | Terms and short answers |
+| [Overview](overview.md) | What Orelyx is, getting started, networks |
+| [Launching a coin](launch.md) | The launch form, the launch transaction, the first buy and the launch window |
+| [The price curve](curve.md) | The price curve and the curve figure |
+| [Fees](fees.md) | Every fee, how it is set and who receives it |
+| [Locked liquidity](liquidity-lock.md) | Why the liquidity cannot be removed, and how to check it |
+| [Trading](trading.md) | The market, quotes, routing, slippage and approvals |
+| [Market data](market-data.md) | Where every number comes from |
+| [Account](account.md) | The account page, connecting a wallet and the bulletin |
+| [Contracts](contracts.md) | The contract addresses and the pool configuration |
+| [Security](security.md) | Safe habits, and what is and is not guaranteed |
+| [Troubleshooting](troubleshooting.md) | Common problems |
+| [Glossary](glossary.md) · [FAQ](faq.md) | Terms and short answers |
 
-## Related
-
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/Orelyx-apps/contracts) | The Launcher and token sources and a script that rebuilds their bytecode |
-| [api](https://github.com/Orelyx-apps/api) | The public read API |
-| [interfaces](https://github.com/Orelyx-apps/interfaces) | The ABIs and the contract addresses |
-| [verify](https://github.com/Orelyx-apps/verify) | Checks that an address is the Launcher or a coin it launched |
+The app is at [orelyx.vercel.app](https://orelyx.vercel.app), the public API at `https://orelyx.vercel.app/api`
+([reference](https://github.com/Orelyx-apps/api)), and the contracts on Robinhood Chain (chain ID 4663).
 
 ## License
 
-[MIT](LICENSE)
+MIT
